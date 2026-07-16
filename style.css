@@ -1,7 +1,30 @@
 body {
   background-color: #f7f8fb;
 }
-
+/* ---------Navbar Section------------ */
+nav{
+ 
+  .nav-right{
+    .nav-font{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .nav-font:hover{
+      background-color: #F3F4F6;
+      i{
+        color: #364152 !important;
+      }
+    }
+  }
+   @media screen and (max-width:766px){
+    .nav-right{
+      .nav-font,.special-t{
+        display: none;
+      }
+    }
+  }
+}
 /* -----------Main Section------------ */
 main {
   .shadowing {
@@ -54,9 +77,9 @@ main {
           pointer-events: none;
         }
         #search:focus-visible {
-  outline: none;
-  border: 1px solid #8e51ff;
-  box-shadow: 0 0 0 2px #E4D8FF;
+          outline: none;
+          border: 1px solid #8e51ff;
+          box-shadow: 0 0 0 2px #e4d8ff;
         }
         #search::placeholder {
           color: #9ca3af;
