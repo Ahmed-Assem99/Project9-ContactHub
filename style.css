@@ -1,0 +1,70 @@
+body {
+  background-color: #f7f8fb;
+}
+
+/* -----------Main Section------------ */
+main {
+  .shadowing {
+    border: 3px solid #f3f4f6;
+
+    transition: box-shadow 0.2s ease;
+  }
+  .shadowing:hover {
+    box-shadow: 0 4px 4px rgba(15, 23, 42, 0.12);
+  }
+  .hero {
+    .hero-head {
+      .card-icon {
+        height: 48px;
+        width: 48px;
+      }
+      .card1 {
+        .card-icon {
+          background-color: #1a65fe;
+        }
+      }
+      .card2 {
+        .card-icon {
+          background-color: #ff9600;
+        }
+      }
+      .card3 {
+        .card-icon {
+          background-color: #f30338;
+        }
+      }
+      .card-text {
+        h4 {
+          font-size: 14px;
+        }
+      }
+    }
+    .hero-body {
+      .contacts {
+        #search {
+          border: 1px solid #e6e7eb;
+        }
+        .search-icon {
+          position: absolute;
+          left: 14px;
+          top: 50%;
+          transform: translateY(-50%);
+          color: #9ca3af;
+          font-size: 15px;
+          pointer-events: none;
+        }
+        #search:focus-visible {
+  outline: none;
+  border: 1px solid #8e51ff;
+  box-shadow: 0 0 0 2px #E4D8FF;
+        }
+        #search::placeholder {
+          color: #9ca3af;
+          font-size: 13px;
+          font-weight: 400;
+          opacity: 1;
+        }
+      }
+    }
+  }
+}
