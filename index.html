@@ -3,7 +3,61 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ContactHub</title>
+    <title>ContactHub - Smart Contact Manager</title>
+    <link rel="icon" type="image/png" href="./images/favicon.png" />
+
+    <meta
+      name="description"
+      content="ContactHub is a modern contact management application that lets you organize, search, edit, and manage your contacts with favorites, emergency contacts, and quick call or email actions."
+    />
+
+    <meta name="author" content="Ahmed El Fakharany" />
+
+    <meta
+      name="keywords"
+      content="contact manager, contacts, phonebook, address book, javascript, bootstrap, html, css, local storage, web development"
+    />
+
+    <meta name="theme-color" content="#7F23FD" />
+
+    <link rel="canonical" href="https://project9-contact-hub.vercel.app/" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="ContactHub - Smart Contact Manager" />
+
+    <meta
+      property="og:description"
+      content="Manage, organize, and search your contacts with favorites, emergency contacts, and one-click call or email actions."
+    />
+
+    <meta property="og:type" content="website" />
+
+    <meta
+      property="og:url"
+      content="https://project9-contact-hub.vercel.app/"
+    />
+
+    <meta property="og:image" content="./images/favicon.png" />
+
+    <!-- Twitter -->
+    <meta
+      property="twitter:title"
+      content="ContactHub - Smart Contact Manager"
+    />
+
+    <meta
+      property="twitter:description"
+      content="Manage, organize, and search your contacts with favorites, emergency contacts, and one-click call or email actions."
+    />
+
+    <meta
+      property="twitter:url"
+      content="https://project9-contact-hub.vercel.app/"
+    />
+
+    <meta property="twitter:image" content="./images/favicon.png" />
+
+    <meta property="twitter:card" content="summary_large_image" />
 
     <link
       rel="stylesheet"
@@ -144,7 +198,8 @@
               <div class="contacts">
                 <h3 class="fw-bold" style="font-size: 30px">All Contacts</h3>
                 <p class="fw-light text-secondary pt-1" style="font-size: 13px">
-                  Manage and organize your <span id="contactsCount">0</span>  contacts
+                  Manage and organize your
+                  <span id="contactsCount">0</span> contacts
                 </p>
                 <div class="search-box position-relative">
                   <i
@@ -230,9 +285,7 @@
                     </p>
                   </div>
                 </div>
-                <div class="fav-data bg-white">
-
-                </div>
+                <div class="fav-data bg-white"></div>
               </div>
               <div
                 class="emergency rounded-4 overflow-hidden shadow-sm"
@@ -264,8 +317,7 @@
                     </p>
                   </div>
                 </div>
-                <div class="emer-data bg-white">
-                </div>
+                <div class="emer-data bg-white"></div>
               </div>
             </div>
           </div>
@@ -368,7 +420,11 @@
 
             <div class="d-flex gap-3 mb-4 mt-3">
               <div class="form-check">
-                <input class="form-check-input" type="checkbox" id="userFavorite" />
+                <input
+                  class="form-check-input"
+                  type="checkbox"
+                  id="userFavorite"
+                />
                 <label
                   class="form-check-label d-flex align-items-center gap-2"
                   for="favorite"
@@ -399,11 +455,17 @@
           </div>
 
           <div class="modal-footer border-0 d-flex gap-2">
-            <button class="btn btn-light border flex-fill py-2 rounded-3" data-bs-dismiss="modal">
+            <button
+              class="btn btn-light border flex-fill py-2 rounded-3"
+              data-bs-dismiss="modal"
+            >
               Cancel
             </button>
 
-            <button class="btn save-btn flex-fill py-2 rounded-3" onclick="addContact()">
+            <button
+              class="btn save-btn flex-fill py-2 rounded-3"
+              onclick="addContact()"
+            >
               <i class="fa-solid fa-check me-2"></i>
               Save Contact
             </button>
