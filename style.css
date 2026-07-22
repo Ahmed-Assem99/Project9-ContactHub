@@ -37,16 +37,18 @@ nav {
   }
 }
 /* -----------Main Section------------ */
-main {
-  padding-top: 60px;
   .shadowing {
     border: 1px solid #f3f4f6;
     box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
     transition: box-shadow 0.2s ease;
   }
-  .shadowing:hover {
+    .shadowing:hover {
     box-shadow: 0 4px 4px rgba(15, 23, 42, 0.12);
   }
+main {
+  padding-top: 60px;
+
+
   .hero {
     .hero-head {
       .card-icon {
@@ -144,6 +146,21 @@ main {
     font-size:10px;
     border:2px solid white;
 }
+.emergency-badge{
+    position:absolute;
+    right:-5px;
+    bottom:0px;
+    width:22px;
+    height:22px;
+    border-radius:50%;
+    background:#fa4747;;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:10px;
+    border:2px solid white;
+}
 
 .contact-top h5{
     font-size:20px;
@@ -209,6 +226,14 @@ main {
     background:#f8fafc;
     margin-right:6px;
     transition:.25s;
+    
+        display: inline-flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-decoration: none;
 }
 
 .icon-btn:hover{
@@ -259,6 +284,22 @@ main {
     border-radius:10px;
     background:#dcfce7;
     color:#16a34a;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+}
+.dec-btn{
+    width:32px;
+    height:32px;
+    border:none;
+    border-radius:10px;
+    background:#FFF1F2;
+    color: #FF2157;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
 }
     }
   }
